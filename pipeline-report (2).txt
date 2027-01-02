@@ -1,0 +1,58 @@
+TASK 6: PIPELINE MONITORING & OPTIMIZATION REPORT
+Project: CartForge Jenkins CI Pipeline (Vishal Kumar)
+Jenkins Job: CartForge-Pipeline
+Build analyzed: #8
+Date shown by Jenkins: 26-Dec-2026
+
+1. PIPELINE EXECUTION TIME
+- Build #8 result: SUCCESS.
+- Duration shown on the build page: 7.9 seconds.
+- Jenkins Stages view rounds the duration to 7 seconds.
+
+2. SUCCESSFUL STAGES
+- The Jenkins Stages view shows all stage indicators for builds #5, #6, #7 and #8 as successful.
+- Build #8 has no failed stage indicators.
+- The screenshot does not display the stage names, so confirm the exact names in Pipeline Overview or the actual build's Console Output before listing them.
+
+3. FAILED STAGES
+- Builds #1, #2, #3 and #4 show failed pipeline runs in the Stages view.
+- Build #8 shows no failed stage indicators.
+- The screenshots do not show the names or causes of the failed stages in builds #1–#4.
+
+4. BUILD HISTORY
+- Builds #1–#4: FAILURE (as shown in the Stages view).
+- Builds #5–#8: SUCCESS (as shown in the Stages view).
+- Latest analyzed build: #8, SUCCESS.
+- Build #8 was started by a GitHub push.
+
+5. CONSOLE OUTPUT / GITHUB HOOK LOG ANALYSIS
+Evidence visible in the supplied screenshots:
+- GitHub Hook Log for Vishal Kumar's repository records a push event on 26-Dec-2026 at 09:30:45 UTC.
+- Jenkins reports "Changes found", indicating that a new revision was detected.
+- Jenkins reports: "Selected Git installation does not exist. Using Default".
+- Jenkins reports: "The recommended git tool is: NONE".
+- Jenkins reports: "No credentials specified".
+- Git version shown: 2.53.0.
+Important: the supplied log screenshot is the GitHub Hook Log, not the build's Console Output. Open build #8 > Console Output to inspect the full stage logs and final result.
+
+6. ARTIFACT VERIFICATION
+- Artifact displayed for build #8: cartforge-artifact.tar.gz
+- Displayed size: 244 B
+- The artifact is listed under Build Artifacts, so Jenkins archived an artifact for this build.
+
+7. IMPROVEMENTS SUGGESTED
+- Configure the correct Git tool under Manage Jenkins > Tools to remove the Git installation warning.
+- Review whether repository credentials are required; the current log says no credentials were specified. If the repository is intentionally public, this may be acceptable.
+- Review the failed builds #1–#4 in their individual Console Outputs to identify and document the actual causes.
+- Track build duration across future builds and compare trends.
+- Review artifact contents and ensure the archive contains the expected application files.
+- Consider notifications for failed builds.
+
+FINAL CHECK BEFORE SUBMISSION
+- Open build #8 > Console Output and confirm the final "Finished: SUCCESS" line.
+- Verify the exact stage names and any warnings/errors in that Console Output.
+- This report is based on the supplied Jenkins screenshots; do not infer causes for builds #1–#4 without checking their logs.
+
+PROJECT OWNER CORRECTION
+- The supplied Jenkins screenshots identify the GitHub repository owner as VISHALKUMAR07-space (Vishal Kumar), not Nitin Mishra.
+- This report is for Vishal Kumar's CartForge Jenkins project. Do not use Nitin Mishra as the project owner.
